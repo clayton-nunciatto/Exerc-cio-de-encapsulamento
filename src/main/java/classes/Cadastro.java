@@ -14,5 +14,8 @@ public class Cadastro {
     public  void setCpf(String cpf) {this.cpf = cpf;}
     public  String getCpf() {return cpf;}
 
+    public void mostrarDados(){
+        System.out.println("\n Nome: " + nome + "\n Cpf: " + cpf + "\n Rg: " + rg);
+    }
 }
 
