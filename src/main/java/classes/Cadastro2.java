@@ -1,12 +1,12 @@
 package classes;
 
-public class Cadastro2 {
+public class Cadastro2 extends Clientes {
 
-    private String nome;
     private int rg;
     private String cpf;
 
     public Cadastro2(String nome, int rg, String cpf){
+
         this.nome = nome;
         this.rg = rg;
         this.cpf = cpf;

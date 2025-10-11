@@ -1,9 +1,16 @@
 package classes;
 
-public class Cadastro {
-    private String nome;
+import org.w3c.dom.ls.LSOutput;
+
+public class Cadastro extends Clientes {
+
     private int rg;
     private String cpf;
+
+    @Override
+    public void pagamento(){
+        System.out.println("cartao");
+    }
 
     public  void setNome(String nome) {this.nome = nome;}
     public  String getNome() {return nome;}
